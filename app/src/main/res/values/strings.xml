@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JotBot</string>
+    <string name="settings">Settings</string>
+
+    <!-- Main screen -->
+    <string name="empty">Tap the mic and say what\'s on your mind.\n\nStart with a bot\'s name to hand it a job, like “Tell Claude to…” or “Grok, …”.</string>
+    <string name="type_hint">Type a note…</string>
+    <string name="send">Send</string>
+    <string name="speak">Speak</string>
+    <string name="stop">Stop</string>
+    <string name="listening">Listening…</string>
+    <string name="finishing">Finishing…</string>
+    <string name="didnt_catch">Didn\'t catch anything</string>
+    <string name="no_speech">Speech recognition isn\'t available on this phone</string>
+    <string name="need_mic">JotBot needs the microphone to take voice notes</string>
+    <string name="speech_error">Speech error (%1$s)</string>
+    <string name="model_failed">Couldn\'t reach the model, used simple rules instead: %1$s</string>
+
+    <string name="send_to">Send to %1$s</string>
+    <string name="send_to_bot">Send to a bot</string>
+    <string name="other_bot">Other bot</string>
+    <string name="keep_as_note">Keep as note</string>
+    <string name="which_bot">Which bot is this for?</string>
+    <string name="no_app_suffix">(no app picked)</string>
+    <string name="send_failed">Couldn\'t open %1$s</string>
+    <string name="pasted_hint">Copied. Paste it in %1$s and send.</string>
+    <string name="instruction_label">Sent as:</string>
+    <string name="note">Note</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="delete">Delete</string>
+    <string name="deleted">Deleted</string>
+
+    <string name="status_thinking">Sorting…</string>
+    <string name="status_note">Note</string>
+    <string name="status_sent">Sent to %1$s</string>
+    <string name="status_waiting">For %1$s, not sent yet</string>
+    <string name="a_bot">a bot</string>
+
+    <!-- Settings -->
+    <string name="section_model">Decision model</string>
+    <string name="model_help">JotBot asks a Gemini or Gemma model whether each note is a command and for which bot. Get a free key at aistudio.google.com. With no key it uses simple rules instead (“Tell Claude to…”, “Grok, …”).</string>
+    <string name="api_key_hint">Gemini API key</string>
+    <string name="model_hint">Model, e.g. gemini-3.5-flash-lite or a gemma model</string>
+    <string name="test_model">Test</string>
+    <string name="testing">Testing…</string>
+    <string name="no_key">No key set. JotBot is using simple rules.</string>
+
+    <string name="section_speech">Speech language</string>
+    <string name="lang_device">Phone default</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">Arabic</string>
+    <string name="lang_ur">Urdu</string>
+
+    <string name="section_behaviour">Behaviour</string>
+    <string name="confirm_label">Ask before sending a command</string>
+    <string name="auto_listen_label">Start listening when I open JotBot</string>
+
+    <string name="section_bots">Bots</string>
+    <string name="bots_help">Tap a bot to choose which app gets its commands. Long-press a bot you added to remove it.</string>
+    <string name="add_bot">Add a bot</string>
+    <string name="next">Next</string>
+    <string name="bot_name_hint">Name, e.g. Gemini</string>
+    <string name="bot_aliases_hint">Other ways you say it, comma separated</string>
+    <string name="opens_app">Opens in %1$s</string>
+    <string name="no_app_picked">No app picked (asks each time)</string>
+    <string name="pick_app_for">App for %1$s</string>
+    <string name="none_ask_each_time">None, ask each time</string>
+    <string name="remove_bot">Remove %1$s?</string>
+
+    <string name="section_assistant">Phone assistant</string>
+    <string name="assistant_help">To open JotBot with the side key: tap the button below, open Digital assistant app (on Samsung: Apps, Choose default apps), and pick JotBot. Then in Settings, Advanced features, Side button, set Press and hold to Digital assistant. You can also set Double press to open JotBot.</string>
+    <string name="open_assistant">Open default apps</string>
+
+    <string name="shortcut_short">Voice note</string>
+    <string name="shortcut_long">New voice note</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#5B5BD6</color>
+    <color name="recording">#E5484D</color>
+    <color name="card_bg">#F2F2F7</color>
+    <color name="live_bg">#E9E8FF</color>
+    <color name="icon_bg">#5B5BD6</color>
+</resources>
